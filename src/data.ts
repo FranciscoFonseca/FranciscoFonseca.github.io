@@ -2,7 +2,7 @@ export const profile = {
   name: 'Francisco Fonseca',
   role: 'Senior Full Stack Developer',
   tagline: 'React Native · TypeScript · Node.js',
-  location: 'San Pedro Sula, Honduras · Remote (UTC-6)',
+  location: 'San Pedro Sula, Honduras · UTC-6',
   intro:
     'I build mobile and web products end to end: React Native apps with native iOS modules, React and Next.js frontends, and Node.js/NestJS backends. 7+ years shipping software for logistics, supply chain, retail and e-commerce teams.',
   email: 'francisco.fonseca997@gmail.com',
